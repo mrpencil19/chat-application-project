@@ -1,0 +1,104 @@
+body, html {
+      height: 100%;
+      margin: 0;
+      background: #f0f2f5;
+      font-family: Arial, sans-serif;
+    }
+    .chat-app {
+      display: flex;
+      height: 100vh;
+    }
+    .sidebar {
+      width: 250px;
+      background: #fff;
+      border-right: 1px solid #ddd;
+      display: flex;
+      flex-direction: column;
+      padding: 1rem;
+    }
+    .sidebar #userInfo {
+      font-weight: 600;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .sidebar button {
+      width: 100%;
+    }
+    .chat-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background: #e9ecef;
+    }
+    #messages {
+      flex: 1;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+    #messages .message {
+      margin-bottom: 0.75rem;
+      padding: 0.5rem 1rem;
+      border-radius: 10px;
+      max-width: 70%;
+      word-wrap: break-word;
+    }
+    #messages .message.self {
+      background: #4981d6;
+      color: #fff;
+      margin-left: auto;
+    }
+    #messages .message.other {
+      background: #fff;
+      border: 1px solid #ccc;
+    }
+    .msgForm {
+      display: flex;
+      padding: 0.5rem 1rem;
+      background: #fff;
+      border-top: 1px solid #ddd;
+    }
+    .msgForm input {
+      flex: 1;
+      padding: 0.5rem 1rem;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      margin-right: 0.5rem;
+    }
+    .msgForm button {
+      border-radius: 25px;
+    }
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 200px;
+        padding: 0.5rem;
+      }
+    }
+.message {
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  max-width: 70%;
+  word-wrap: break-word;
+  position: relative;
+}
+
+.message.self {
+  background: #0d6efd;
+  color: #fff;
+  margin-left: auto;
+}
+
+.message.other {
+  background: #fff;
+  border: 1px solid #ccc;
+  color: #000;
+}
+
+.message .msg-time {
+  display: block;
+  text-align: right;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+  opacity: 0.7;
+}
+
